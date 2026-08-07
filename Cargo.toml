@@ -1,0 +1,8 @@
+[package]
+name = "baychimo"
+version = "0.1.0"
+authors = ["Luuke"]
+edition = "2024"
+
+[dependencies]
+rltk = { version = "0.8.7" }
